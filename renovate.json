@@ -2,7 +2,5 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
   "dependencyDashboardTitle": "依存crate・GitHub Actionsの更新状況",
-  "dependencyDashboardApproval": true,
-  "minimumReleaseAge": "1 day",
-  "dependencyDashboardHeader": "新しい版が出ているものの一覧です(Renovateが自動更新)。PRは作りません。PRが欲しいものはチェックを入れてください。"
+  "dependencyDashboardHeader": "新しいバージョンの一覧です(Renovateが自動更新)。毎月1日にまとめてPRを作り、patch・minorはCIが通れば自動でマージします。majorは手でマージしてください。公開から3日未満のバージョンは待ちます。"
 }
